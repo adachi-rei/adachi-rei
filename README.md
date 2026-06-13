@@ -34,7 +34,3 @@
 <p align="center">
   I DO NOT SUPPORT ADACHI REI'S CREATOR!!!!
 </p>
-
-ㅤ
-
-psst... if you're an rper [click me](https://lookingforrpers.straw.page/)
